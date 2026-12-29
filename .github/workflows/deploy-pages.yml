@@ -33,7 +33,7 @@ jobs:
 
       - name: Build site
         run: |
-          mkdir -p _site
+          mkdir -p _site/js
           tar --exclude=.git --exclude=.github --exclude=node_modules --exclude=_site -cf - . | tar -xf - -C _site
           cp node_modules/papaparse/papaparse.min.js _site/js/papaparse.min.js
 
