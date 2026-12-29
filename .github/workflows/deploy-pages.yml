@@ -38,7 +38,7 @@ jobs:
           cp node_modules/papaparse/papaparse.min.js _site/js/papaparse.min.js
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
