@@ -1,6 +1,7 @@
 {
+  "name": "lorcana-app-importer",
   "private": true,
   "dependencies": {
-    "papaparse": "file:./js"
+    "papaparse": "^5.7.1"
   }
 }
